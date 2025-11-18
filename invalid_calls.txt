@@ -1,0 +1,6 @@
+
+Invalid call to add_product: (101, 45000)
+Traceback (most recent call last):
+  File "c:\Users\priya\OneDrive\Desktop\Python\IP validation.py", line 20, in wrapper
+    return func(*args, **kwargs)
+TypeError: add_product() missing 1 required positional argument: 'price'
